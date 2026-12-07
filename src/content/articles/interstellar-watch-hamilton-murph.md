@@ -7,6 +7,8 @@ film: Interstellar
 year: 2014
 watch: Hamilton Murph
 tone: teal
+cover: /images/articles/interstellar-murph/interstellar-cooper-matthew-mcconaughey-brand-anne-hathaway.webp
+coverAlt: Matthew McConaughey as Cooper and Anne Hathaway as Brand in NASA space suits aboard the Endurance in Interstellar
 seoTitle: "Interstellar Watch: the Hamilton Murph and its Morse Code"
 summary: "The watch in Interstellar (2014) is a custom Hamilton that Cooper (Matthew McConaughey) gives his daughter Murph before leaving Earth. Later, from inside the tesseract, Cooper moves its seconds hand to send her vital data in Morse code. In 2019 Hamilton turned the prop into the Khaki Field Murph, a 42mm automatic with \"Eureka\" written in Morse code on the seconds hand, followed in 2022 by a 38mm version."
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://teddybaldassarre.com/en-int/blogs/watches/hamilton-murph-38-owners-review
   - title: "Hamilton: Khaki Field Murph collection"
     url: https://www.hamiltonwatch.com/en-us/collection/khaki-field/murph-auto.html
+  - title: "Worn & Wound: Hamilton watches in Interstellar"
+    url: https://wornandwound.com/hamilton-watches-interstellar/
   - title: "Fratello: The Hamilton Murph, a pretty cool watch for under 1000 euro"
     url: https://www.fratellowatches.com/hamilton-murph/
 faq:
@@ -35,15 +39,20 @@ Most watches in films are props in the background. In ***Interstellar***, the wa
 
 ## The watch in the film
 
-In Christopher Nolan's ***Interstellar*** (2014), **Cooper** (Matthew McConaughey) is about to leave Earth on a mission that may last decades. Before he leaves, he gives his daughter **Murph** a watch identical to his own, so that she can count the time until he comes back.
+In Christopher Nolan's ***Interstellar*** (2014), **Cooper** (Matthew McConaughey) is about to leave Earth on a mission that may last decades. Before he leaves, he gives his daughter **Murph** a Hamilton watch, so that she can count the time until he comes back. On his own wrist Cooper wears a different Hamilton: according to Worn & Wound, a **Khaki Pilot Day Date Auto**, reference H64615135, a catalogue model.
 
 Years later, trapped in the tesseract beyond a black hole, Cooper finds a way to reach her across time. He moves the **seconds hand** of Murph's watch, encoding the quantum data she needs in **Morse code**. Murph, now an adult scientist played by Jessica Chastain, sees the hand twitching and understands. "Eureka".
 
-The watch was not an existing model. As Teddy Baldassarre recounts, it was designed from scratch for the film, with property master Ritchie Kremer and Christopher Nolan, and it needed real practical effects to make the hand move in code on camera.
+Murph's watch, on the other hand, was not on sale. Hamilton developed it specifically for the film: Teddy Baldassarre credits the collaboration between property master Ritchie Kremer and Christopher Nolan, and the scene needed real practical effects to make the hand move in code on camera.
+
+<figure>
+  <img src="/images/articles/interstellar-murph/hamilton-khaki-field-murph-and-interstellar-cooper-murph-watches.webp" alt="Hamilton Khaki Field Murph with black dial and leather strap next to a scene from Interstellar showing Cooper's Hamilton Khaki Pilot Day Date on a bracelet and Murph's watch" width="1200" height="800" loading="lazy" />
+  <figcaption>The Khaki Field Murph (left) and the two watches in the film: Cooper's Khaki Pilot Day Date and Murph's watch (right).</figcaption>
+</figure>
 
 ## From prop to watch: the Hamilton Khaki Field Murph
 
-Fans asked for it for years, and in **2019** Hamilton released it: the **Khaki Field Murph**, reference H70605731.
+In **2019**, five years after the film, Hamilton turned the prop into a real watch: the **Khaki Field Murph**, reference H70605731.
 
 - **42mm steel case**, 100m water resistance, no date
 - **H-10 automatic movement**, 3 Hz, **80 hours** of power reserve
@@ -51,6 +60,17 @@ Fans asked for it for years, and in **2019** Hamilton released it: the **Khaki F
 - the word **"Eureka" in Morse code** on the seconds hand, in tiny luminous dots and dashes
 
 In **2022** Hamilton added a **38mm** version, and in 2024 a white dial and a bracelet option. Prices remain accessible: about $995 for the 42mm at launch, and $945 to $995 for the 38mm, according to Teddy Baldassarre.
+
+<figure class="pair">
+  <img src="/images/articles/interstellar-murph/hamilton-khaki-field-murph-steel-bracelet-on-wrist.webp" alt="Hamilton Khaki Field Murph with black dial on a steel bracelet, worn on the wrist" width="399" height="501" loading="lazy" />
+  <img src="/images/articles/interstellar-murph/hamilton-khaki-field-murph-blue-dial.webp" alt="Hamilton Khaki Field Murph with a sparkling blue dial, beige numerals and cathedral hands on a black leather strap" width="1200" height="1600" loading="lazy" />
+  <figcaption>The Murph on a steel bracelet (left) and with a blue dial (right).</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/articles/interstellar-murph/christopher-nolan-hamilton-khaki-field-murph.webp" alt="Black and white portrait of director Christopher Nolan next to the Hamilton Khaki Field Murph with black dial and leather strap" width="1600" height="1047" loading="lazy" />
+  <figcaption>Christopher Nolan and the watch born from his film.</figcaption>
+</figure>
 
 <figure>
   <img src="/images/articles/interstellar-murph/hamilton-murph-interstellar-eureka-morse-code-seconds-hand.webp" alt="The word Eureka written in Morse code letter by letter: E dot, U dot dot dash, R dot dash dot, E dot, K dash dot dash, A dot dash" width="1600" height="900" loading="lazy" />

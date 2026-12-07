@@ -7,6 +7,8 @@ film: Top Gun
 year: 1986–2022
 watch: Porsche Design Chronograph and IWC
 tone: steel
+cover: /images/articles/top-gun-watches/porsche-design-orfina-chronograph-black-pvd-top-gun-maverick.webp
+coverAlt: All-black Porsche Design Chronograph by Orfina with black PVD case, red seconds hand and tachymeter scale, the watch Maverick wears in Top Gun
 seoTitle: "Top Gun Watch: What Maverick and the Pilots Wear"
 summary: "In Top Gun (1986) and Top Gun: Maverick (2022), Tom Cruise's Maverick wears an all-black Porsche Design Chronograph made by Orfina. In the 2022 sequel, several of the young pilots, including Rooster, Phoenix and Bob, wear IWC Pilot's Watches in the \"Strike Fighter Tactics Instructor\" (SFTI) editions, ceramic models that IWC makes only for graduates of the real TOP GUN school, its partner since 2007."
 sources:
@@ -38,13 +40,24 @@ When people search for "the Top Gun watch", they usually mean one of two very di
 
 ## Top Gun (1986): the black Porsche Design Chronograph
 
-In the first ***Top Gun***, Tom Cruise's **Pete "Maverick" Mitchell** wears an all-black **Porsche Design Chronograph**, made by the Swiss company **Orfina** and coated in black PVD. It was designed in the 1970s by Ferdinand Alexander Porsche, the designer of the Porsche 911, and it was one of the first entirely black watches on the market.
+In the first ***Top Gun***, Tom Cruise's **Pete "Maverick" Mitchell** wears an all-black **Porsche Design Chronograph**, made by the Swiss company **Orfina** and coated in black PVD. It was designed in the 1970s by Ferdinand Alexander Porsche, the designer of the Porsche 911, and its all-black look was unusual for a watch at the time.
 
 It suited the character perfectly: a fighter pilot's chronograph that looks like an instrument, not jewellery, and that disappears in the dark of a cockpit.
+
+<figure class="pair">
+  <img src="/images/articles/top-gun-watches/tom-cruise-maverick-top-gun-1986-flight-suit.webp" alt="Tom Cruise as Maverick in Top Gun (1986) wearing aviator sunglasses and a flight suit with squadron patches in front of a fighter jet" width="596" height="335" loading="lazy" />
+  <img src="/images/articles/top-gun-watches/top-gun-1986-maverick-iceman-porsche-design-watch.webp" alt="Tom Cruise as Maverick and Val Kilmer as Iceman in Top Gun (1986), with the black Porsche Design chronograph on Maverick's wrist" width="545" height="366" loading="lazy" />
+  <figcaption>Maverick in 1986 (left) and with Iceman, the black chronograph on his wrist (right).</figcaption>
+</figure>
 
 ## Top Gun: Maverick (2022): the same watch, 36 years later
 
 In ***Top Gun: Maverick***, Maverick again wears the **black Porsche Design Chronograph**. According to Monochrome Watches, it is not the very same piece worn in 1986, but the same model in much better condition. On screen, the message is clear: Maverick has changed jets, not habits.
+
+<figure>
+  <img src="/images/articles/top-gun-watches/porsche-design-orfina-chronograph-steel.webp" alt="Porsche Design Chronograph by Orfina in brushed steel with black dial, day-date window, orange seconds hand and tachymeter bezel" width="1280" height="814" loading="lazy" />
+  <figcaption>The same Porsche Design chronograph by Orfina, here in steel instead of black PVD.</figcaption>
+</figure>
 
 ## The IWC watches of the young pilots
 
@@ -54,6 +67,12 @@ In *Top Gun: Maverick*, at least three of the young aviators wear IWC: **Rooster
 
 - **Pilot's Watch Mark XVIII Edition SFTI**, ref. IW324705
 - **Pilot's Watch Chronograph Edition SFTI**, ref. IW389004, with flyback chronograph
+
+<figure class="pair">
+  <img src="/images/articles/top-gun-watches/iwc-pilots-watch-chronograph-top-gun-ceramic-on-wrist.webp" alt="IWC Pilot's Watch Chronograph TOP GUN in black ceramic with day-date and black rubber strap, worn on the wrist" width="375" height="812" loading="lazy" />
+  <img src="/images/articles/top-gun-watches/iwc-pilots-watch-double-chronograph-top-gun-ceramic.webp" alt="IWC Pilot's Watch Double Chronograph TOP GUN in black ceramic with black dial, day-date window and red details" width="720" height="960" loading="lazy" />
+  <figcaption>Two IWC TOP GUN pilot's chronographs in black ceramic from the public collection.</figcaption>
+</figure>
 
 Both are in black ceramic, with the Navy Fighter Weapons School patch on the dial. And here is the detail that makes them special: you cannot buy them. As Monochrome Watches explains, IWC makes them only for the graduates of the TOP GUN programme.
 
