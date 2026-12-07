@@ -7,6 +7,8 @@ film: Winning
 year: 1969
 watch: Rolex Daytona ref. 6239
 tone: noir
+cover: /images/articles/paul-newman-daytona/paul-newman-wearing-his-rolex-daytona-6239-exotic-dial.webp
+coverAlt: Black and white photo of Paul Newman wearing his Rolex Daytona, next to a close-up of his own Daytona ref. 6239 with white exotic dial and black sub-dials
 seoTitle: "Paul Newman Daytona: the Rolex 6239 and its $17.8M Story"
 summary: "A \"Paul Newman\" Daytona is a vintage Rolex Cosmograph Daytona with the so-called exotic dial, named after the actor who wore one. Paul Newman's own watch, a reference 6239 given to him by his wife Joanne Woodward and engraved \"Drive Carefully Me\", sold at Phillips New York on 26 October 2017 for $17.8 million, at the time the most expensive wristwatch ever sold at auction."
 sources:
@@ -46,6 +48,17 @@ It was around the time of *Winning* that Woodward bought him a Rolex chronograph
 Rolex launched the **Cosmograph Daytona** in **1963**, with the reference 6239, a manual-winding chronograph named after the Daytona race track in Florida and its tachymeter bezel made to time laps and measure speed.
 
 Some Daytonas came with a special dial, known as the "exotic" dial: contrasting sub-dials and Art Deco-style numerals, a little different from the standard version. As Sotheby's recounts, the model was not an immediate success. Years later, collectors noticed that Newman wore exactly that dial, and the exotic Daytona was renamed after him. Today "Paul Newman" refers to that dial, on several vintage Daytona references, and it is one of the most sought-after configurations in vintage watch collecting.
+
+<figure class="pair">
+  <img src="/images/articles/paul-newman-daytona/rolex-daytona-paul-newman-exotic-dial-white-on-wrist.webp" alt="Vintage Rolex Cosmograph Daytona with white Paul Newman exotic dial, black sub-dials, red Daytona text and steel tachymeter bezel on a black suede strap" width="1600" height="1600" loading="lazy" />
+  <img src="/images/articles/paul-newman-daytona/rolex-daytona-paul-newman-black-dial.webp" alt="Vintage Rolex Daytona with black Paul Newman exotic dial and cream sub-dials on a steel bracelet, held in the palm of a hand" width="1280" height="853" loading="lazy" />
+  <figcaption>The exotic dial in its two classic colourways: white with black sub-dials (left) and black with cream sub-dials (right).</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/articles/paul-newman-daytona/rolex-daytona-paul-newman-dial-tropical-brown-subdials.webp" alt="Vintage Rolex Oyster Cosmograph with Paul Newman exotic dial whose sub-dials have faded to brown, black tachymeter bezel, worn with a white shirt cuff" width="1600" height="1068" loading="lazy" />
+  <figcaption>With age, some sub-dials fade from black to brown: collectors call them "tropical" dials.</figcaption>
+</figure>
 
 <figure>
   <img src="/images/articles/paul-newman-daytona/how-a-tachymeter-bezel-works-chronograph-speed.webp" alt="Diagram of a chronograph with tachymeter bezel: a 20-second measurement points to 180 on the scale, meaning 180 km/h" width="1600" height="900" loading="lazy" />
